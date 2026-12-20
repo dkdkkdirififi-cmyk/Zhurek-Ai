@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ZHUREK AI</string>
+    <string name="app_tagline">Intelligence with Heart</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_voice">Voice</string>
+    <string name="nav_images">Images</string>
+    <string name="nav_memory">Memory</string>
+    <string name="nav_settings">Settings</string>
+    <string name="cd_zhurek_logo">ZHUREK AI heart logo</string>
+    <string name="cd_open_history">Open chat history</string>
+    <string name="cd_new_chat">Start new chat</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_stop_streaming">Stop response generation</string>
+    <string name="cd_voice_mode">Open voice chat</string>
+    <string name="cd_microphone">Speak message</string>
+    <string name="cd_copy_code">Copy code</string>
+    <string name="cd_speak_message">Read message aloud</string>
+    <string name="cd_save_memory">Save to AI memory</string>
+    <string name="cd_save_image">Save image to device gallery</string>
+    <string name="cd_delete_item">Delete item</string>
+    <string name="cd_edit_item">Edit item</string>
+    <string name="cd_rename_chat">Rename conversation</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_open_settings">Open settings</string>
+    <string name="msg_placeholder">Message ZHUREK AI…</string>
+    <string name="msg_image_prompt">Describe the image to generate…</string>
+    <string name="msg_memory_empty">No saved memories yet. Approve facts from chat or add your own.</string>
+    <string name="msg_images_empty">No generated images yet. Describe a scene above to create one.</string>
+    <string name="msg_api_key_missing">OpenRouter key is not configured. Add OPENROUTER_API_KEY in the AI Studio Secrets panel or configure a secure backend proxy URL.</string>
+</resources>

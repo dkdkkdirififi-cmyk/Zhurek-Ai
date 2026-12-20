@@ -1,0 +1,8 @@
+{
+  "name": "ZHUREK AI",
+  "description": "Premium black and crimson AI assistant with OpenRouter streaming chat in Kazakh, Russian, and English, voice conversation, image generation, syntax-highlighted coding, persistent memory, and chat history.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
